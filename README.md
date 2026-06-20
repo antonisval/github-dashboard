@@ -1,18 +1,17 @@
-# Welcome to React Router!
+# Github Dashboard Assignment!
 
-A modern, production-ready template for building full-stack React applications using React Router.
+A Github dashboard that displays information about a user's repositories and followers.
+Github usernames that you can use to test the api: `https://gist.github.com/paulmillr/2657075/a31455729440672467ada20ac10452d74a871e54`
 
-[![Open in StackBlitz](https://developer.stackblitz.com/img/open_in_stackblitz.svg)](https://stackblitz.com/github/remix-run/react-router-templates/tree/main/default)
+## Technologies used:
 
-## Features
-
-- 🚀 Server-side rendering
-- ⚡️ Hot Module Replacement (HMR)
-- 📦 Asset bundling and optimization
-- 🔄 Data loading and mutations
-- 🔒 TypeScript by default
-- 🎉 TailwindCSS for styling
-- 📖 [React Router docs](https://reactrouter.com/)
+- React v19 (Latest version)
+- React Router v7 (used for Client-Side Routing)
+- TypeScript
+- TailwindCSS for styling
+- Vite (fast & easy bundler)
+- Eslint & Prettier (formatting and linting)
+- Vitest & testing-library for tests
 
 ## Getting Started
 
@@ -77,11 +76,3 @@ Make sure to deploy the output of `npm run build`
 │   ├── client/    # Static assets
 │   └── server/    # Server-side code
 ```
-
-## Styling
-
-This template comes with [Tailwind CSS](https://tailwindcss.com/) already configured for a simple default starting experience. You can use whatever CSS framework you prefer.
-
----
-
-Built with ❤️ using React Router.

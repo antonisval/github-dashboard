@@ -1,13 +1,16 @@
-import type { Route } from "./+types/home";
-import { Welcome } from "../welcome/welcome";
+import { Navigate, useLocation } from "react-router";
 
-export function meta({}: Route.MetaArgs) {
+export function meta() {
   return [
-    { title: "New React Router App" },
-    { name: "description", content: "Welcome to React Router!" },
+    { title: "Github Dashboard" },
+    { name: "description", content: "Browse a GitHub user's repositories and followers." },
   ];
 }
 
 export default function Home() {
-  return <Welcome />;
+  // SPA mode (`ssr: false` in react-router.config.ts) disallows route loaders,
+  // so we redirect on the client. Search params (e.g. `?u=octocat`) are forwarded
+  // so deep links keep working.
+  const location = useLocation();
+  return <Navigate to={`/profile${location.search}`} replace />;
 }
